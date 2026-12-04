@@ -904,7 +904,8 @@
   const card = document.getElementById("card");
   const nTo = document.getElementById("nTo"), nMsg = document.getElementById("nMsg"), nFrom = document.getElementById("nFrom");
   function setText(to, from, note) {
-    document.getElementById("g1").textContent = to || "for you";
+    const gateName = document.getElementById("g1");
+    if (gateName) gateName.textContent = to || "for you";
     nTo.textContent = to ? "for " + to : "para el delirio que me provocan tus ojos";
     nTo.hidden = false;
     nMsg.textContent = note || "";
